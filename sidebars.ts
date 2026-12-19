@@ -38,6 +38,16 @@ const sidebars: SidebarsConfig = {
       label: 'Guide',
       link: {type: 'generated-index', slug: '/guide'},
       items: [
+        // {
+        //   type: 'category',
+        //   label: 'Bravely',
+        //   link: {type: 'generated-index', slug: '/guide/bravely'},
+        //   items: [
+        //     'guide/bravely/esploratore',
+        //     'guide/bravely/capo-reparto',
+        //     'guide/bravely/amministratore',
+        //   ],
+        // },
         {
           type: 'category',
           label: 'Portale associativo',
@@ -47,6 +57,7 @@ const sidebars: SidebarsConfig = {
             'guide/portale-trasferimenti',
             'guide/portale-rinnovo-adesione',
             'guide/portale-censimenti',
+            'guide/portale-percorso-senior',
             'guide/portale-cambio-email',
             'guide/portale-consensi-privacy',
             {
